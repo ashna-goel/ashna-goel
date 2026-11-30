@@ -3,7 +3,7 @@
 
 # Hi there, I'm Ashna Goel 👋
 
-### Software Development · Data Science · Technology
+### Computer Science & Data Science Developer
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=9B8AFB&center=true&vCenter=true&width=600&lines=Turning+ideas+into+code;Exploring+AI+and+Data+Science;Building+meaningful+solutions" alt="Typing SVG" />
 
@@ -13,23 +13,23 @@
 
 ## ✨ About Me
 
-I'm a developer passionate about the intersection of computer science, data science, and technology. I enjoy turning complex problems into intuitive, meaningful solutions through code.
+I'm a developer passionate about computer science, data science, and building technology that solves real-world problems. I enjoy exploring new technologies and bringing ideas to life through code.
 
-- 🔭 Currently working on **FocusMate — A Study App**
-- 💻 Interested in software engineering, AI, and machine learning
-- 📊 Exploring the power of data-driven solutions
-- 🌱 Always learning, experimenting, and building
-- 🤝 Open to collaboration on innovative projects
+- 🔭 Currently building **FocusMate — A Study App**
+- 💻 Interested in Software Engineering and Full-Stack Development
+- 🧠 Exploring Artificial Intelligence and Machine Learning
+- 📊 Passionate about data-driven solutions
+- 🌱 Continuously learning and developing new skills
 
 ---
 
-## 🚀 Featured Project
+## 🚀 Current Project
 
 ### 📚 FocusMate
 
-A study application focused on helping students stay organized, productive, and focused throughout their academic journey.
+A study application designed to help students stay focused, organized, and productive throughout their academic journey.
 
-**Status:** In Development
+![Status](https://img.shields.io/badge/Status-In%20Development-9B8AFB?style=flat-square)
 
 ---
 
@@ -50,57 +50,33 @@ A study application focused on helping students stay organized, productive, and 
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" width="48" height="48" alt="Pandas" />
 </p>
 
-### Databases & Cloud
+### Databases
 
-![Cloud](https://skillicons.dev/icons?i=mysql,postgres,mongodb,firebase,aws,azure&theme=dark)
+![Databases](https://skillicons.dev/icons?i=mysql,postgres,mongodb,firebase&theme=dark)
+
+### Cloud & DevOps
+
+![Cloud](https://skillicons.dev/icons?i=aws,azure,docker,linux&theme=dark)
 
 ### Developer Tools & Design
 
-![Tools](https://skillicons.dev/icons?i=git,github,docker,linux,figma,arduino&theme=dark)
+![Tools](https://skillicons.dev/icons?i=git,github,figma,arduino&theme=dark)
 
 ---
 
-## 📊 GitHub Analytics
+## 💡 Areas of Interest
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=ashna-goel&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ashna-goel&layout=compact&theme=tokyonight&hide_border=true" />
-
-<img width="70%" src="https://streak-stats.demolab.com?user=ashna-goel&theme=tokyonight&hide_border=true" />
+![Software Engineering](https://img.shields.io/badge/Software_Engineering-9B8AFB?style=for-the-badge)
+![Data Science](https://img.shields.io/badge/Data_Science-7C83FD?style=for-the-badge)
+![Artificial Intelligence](https://img.shields.io/badge/Artificial_Intelligence-6C63FF?style=for-the-badge)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-9B8AFB?style=for-the-badge)
+![Full Stack Development](https://img.shields.io/badge/Full_Stack_Development-7C83FD?style=for-the-badge)
 
 </div>
 
----
-
-## 📈 Contribution Activity
-
 <div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ashna-goel&theme=tokyo-night&hide_border=true" width="100%" />
-
-</div>
-
----
-
-## 🌐 Let's Connect
-
-<div align="center">
-
-<a href="https://github.com/ashna-goel">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-*"Curiosity drives learning. Learning drives innovation."*
-
-<img src="https://komarev.com/ghpvc/?username=ashna-goel&style=flat-square&color=9B8AFB&label=Profile+Views" />
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=9B8AFB&height=100&section=footer" width="100%" />
 
