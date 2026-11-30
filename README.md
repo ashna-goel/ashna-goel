@@ -41,7 +41,7 @@ A study application designed to help students stay focused, organized, and produ
 
 ### Web & Application Development
 
-![Development](https://skillicons.dev/icons?i=react,angular,nodejs,spring&theme=dark)
+![Development](https://skillicons.dev/icons?i=react,angular,nodejs&theme=dark)
 
 ### Data Science & Machine Learning
 
@@ -52,15 +52,15 @@ A study application designed to help students stay focused, organized, and produ
 
 ### Databases
 
-![Databases](https://skillicons.dev/icons?i=mysql,postgres,mongodb,firebase&theme=dark)
+![Databases](https://skillicons.dev/icons?i=mysql,postgres&theme=dark)
 
-### Cloud & DevOps
+### Cloud & Operating Systems
 
-![Cloud](https://skillicons.dev/icons?i=aws,azure,docker,linux&theme=dark)
+![Cloud](https://skillicons.dev/icons?i=aws,linux&theme=dark)
 
 ### Developer Tools & Design
 
-![Tools](https://skillicons.dev/icons?i=git,github,figma,arduino&theme=dark)
+![Tools](https://skillicons.dev/icons?i=git,github,figma&theme=dark)
 
 ---
 
