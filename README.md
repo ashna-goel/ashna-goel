@@ -15,14 +15,14 @@
 
 I'm a developer passionate about computer science, data science, and building technology that solves real-world problems. I enjoy exploring new technologies and bringing ideas to life through code.
 
-- 🔭 Currently building **FocusMate — A Study App**
-- 🧠 Exploring Artificial Intelligence and Machine Learning
-- 📊 Passionate about data-driven solutions
-- 🌱 Continuously learning and developing new skills
+- Currently building **FocusMate — A Study App**
+- Exploring Artificial Intelligence and Machine Learning
+- Passionate about data-driven solutions
+- Continuously learning and developing new skills
 
 ---
 
-## 🚀 Current Project
+## Current Project
 
 ### 📚 FocusMate
 
